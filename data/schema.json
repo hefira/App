@@ -1,0 +1,112 @@
+{
+  "mac_models": [
+    {
+      "name": "MacBook Pro M1 Pro",
+      "chip": "M1 Pro",
+      "cpu_cores": 10,
+      "gpu_cores": 16,
+      "memory_bandwidth_gbps": 200,
+      "unified_memory": true
+    },
+    {
+      "name": "MacBook Pro M1 Max",
+      "chip": "M1 Max",
+      "cpu_cores": 10,
+      "gpu_cores": 32,
+      "memory_bandwidth_gbps": 400,
+      "unified_memory": true
+    },
+    {
+      "name": "Mac Studio M2 Max",
+      "chip": "M2 Max",
+      "cpu_cores": 12,
+      "gpu_cores": 38,
+      "memory_bandwidth_gbps": 400,
+      "unified_memory": true
+    },
+    {
+      "name": "Mac Studio M2 Ultra",
+      "chip": "M2 Ultra",
+      "cpu_cores": 24,
+      "gpu_cores": 76,
+      "memory_bandwidth_gbps": 800,
+      "unified_memory": true
+    },
+    {
+      "name": "MacBook Pro M3 Max",
+      "chip": "M3 Max",
+      "cpu_cores": 16,
+      "gpu_cores": 40,
+      "memory_bandwidth_gbps": 400,
+      "unified_memory": true
+    }
+  ],
+  "pc_cpus": [
+    {
+      "name": "Intel Core i9-14900K",
+      "single_core_score": 2350,
+      "multi_core_score": 24500
+    },
+    {
+      "name": "AMD Ryzen 9 7950X",
+      "single_core_score": 2250,
+      "multi_core_score": 26000
+    },
+    {
+      "name": "Intel Core i7-14700H",
+      "single_core_score": 2050,
+      "multi_core_score": 21000
+    }
+  ],
+  "pc_gpus": [
+    {
+      "name": "NVIDIA RTX 4090",
+      "tflops": 82.6,
+      "vram_gb": 24
+    },
+    {
+      "name": "NVIDIA RTX 4080 Super",
+      "tflops": 52.0,
+      "vram_gb": 16
+    },
+    {
+      "name": "AMD Radeon RX 7900 XTX",
+      "tflops": 61.0,
+      "vram_gb": 24
+    }
+  ],
+  "baseline_benchmarks": {
+    "games": [
+      {
+        "title": "Cyberpunk 2077",
+        "reference_fps_1080p": 95,
+        "reference_fps_1440p": 70,
+        "reference_fps_4k": 38
+      },
+      {
+        "title": "Minecraft",
+        "reference_fps_1080p": 240,
+        "reference_fps_1440p": 180,
+        "reference_fps_4k": 110
+      },
+      {
+        "title": "Counter-Strike 2",
+        "reference_fps_1080p": 300,
+        "reference_fps_1440p": 210,
+        "reference_fps_4k": 130
+      },
+      {
+        "title": "Elden Ring",
+        "reference_fps_1080p": 120,
+        "reference_fps_1440p": 85,
+        "reference_fps_4k": 55
+      },
+      {
+        "title": "Valorant",
+        "reference_fps_1080p": 360,
+        "reference_fps_1440p": 260,
+        "reference_fps_4k": 180
+      }
+    ]
+  }
+}
